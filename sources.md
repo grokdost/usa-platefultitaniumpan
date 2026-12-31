@@ -15,3 +15,7 @@
 - https://plateful.science/plateful-titanium-cookware-review/
 - https://kitchenpro.blog/plateful-titanium-cookware-review-pure-titanium-pans-for-healthy-cooking/
 - https://www.plateful.co/pages/reviews
+
+## Dec 31 update (2026-12-31)
+- Title set to: Plateful Titanium Pan | As Seen On TV
+- Official/public review source: https://www.plateful.co/products/titanium-frying-pan
